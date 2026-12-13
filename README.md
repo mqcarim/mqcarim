@@ -23,8 +23,8 @@ document screening service live at small scale (25 results written back as of De
   **16×** the cost, so it did not ship.
 - **[docai-patterns](https://github.com/mqcarim/applied-document-ai-architecture/tree/main/reference)**:
   the reference package inside that repo: five safety patterns, tested (hash-chained ledger, fail-closed banding, narrow
-  provider fallback, ACL-before-rank retrieval, deterministic decision gate). CI breaks the code
-  on purpose and requires the tests to catch it: a generated run kills **609 of 642** mutants, and each of the
-  33 survivors is explained.
+  provider fallback, ACL-before-rank retrieval, deterministic decision gate). A generated
+  mutation run kills **609 of 642** mutants, each of the 33 survivors is explained, and CI
+  applies 22 hand-written breaks on every push.
 
 Python · C#/.NET · PostgreSQL/pgvector · LangGraph · LLM evaluation · ECM and workflow integration
