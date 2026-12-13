@@ -2,7 +2,7 @@
 
 **16 years of ECM & integration architecture → applied AI: evaluation, access-controlled RAG, document AI**
 
-Johannesburg · [LinkedIn](https://www.linkedin.com/in/qasimcarim)
+Johannesburg · [LinkedIn](https://www.linkedin.com/in/qasimcarim) · open to AI engineer and AI architect roles
 
 I design and build document-AI systems that fail closed, and I measure them before I trust them:
 criteria written down before the results, intervals on every rate, negative results published.
