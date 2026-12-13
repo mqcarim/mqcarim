@@ -10,11 +10,12 @@ The two systems behind this work are real: a document and workflow platform in i
 document screening service live at small scale (25 results written back as of December 2026).
 
 - **[grounded-qa-lab](https://github.com/mqcarim/grounded-qa-lab)**: a reproducible,
-  pre-registered evaluation of permission-aware RAG, with CI that replays every number. Published
-  so far for BM25 and vector retrieval; learned-embedding and small-LLM arms are pre-registered and
-  their single test run is pending. Filtering only the citations still let **64 of
-  400** answers disclose restricted facts; applying access inside the retrieval query leaked
-  **none**.
+  pre-registered evaluation of permission-aware RAG on synthetic data, with CI that replays every
+  number. With a small language model as the reader, filtering only the citations let **73 of 400**
+  replies disclose restricted facts by exact match; applying access inside the retrieval query let
+  **none** through. Five of six predictions held on the single test run (the sixth awaits human
+  labels), and the model was confidently wrong on **175 of 308** answers, against 3 of 231 for an
+  extractive reader.
 - **[applied-document-ai-architecture](https://github.com/mqcarim/applied-document-ai-architecture)**:
   architecture, decision records and benchmarks for two document-AI systems I built. Fixing OCR
   word spacing raised fully correct extractions from **29/60 to 39/60**, repeated on a second run.
