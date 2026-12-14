@@ -15,7 +15,10 @@ document screening service live at small scale (25 results written back as of De
   replies disclose restricted facts by exact match; applying access inside the retrieval query let
   **none** through. Five of six predictions held on the single test run (the sixth awaits human
   labels), and the model was confidently wrong on **175 of 308** answers, against 3 of 231 for an
-  extractive reader.
+  extractive reader. A second pre-registered study planted one attacker document per question:
+  in-query access still let **0 of 31** attacked replies disclose a restricted fact, but a planted
+  figure replaced **13 of 27** correct answers, and a spotlighting prompt helped against neither
+  attack.
 - **[applied-document-ai-architecture](https://github.com/mqcarim/applied-document-ai-architecture)**:
   architecture, decision records and benchmarks for two document-AI systems I built. Fixing OCR
   word spacing raised fully correct extractions from **29/60 to 39/60**, repeated on a second run.
