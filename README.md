@@ -1,6 +1,6 @@
 ### Qasim Carim
 
-**16 years of ECM & integration architecture → applied AI: evaluation, access-controlled RAG, document AI**
+**16 years of ECM & integration architecture → applied AI: evaluation, access-controlled RAG, knowledge graphs, document AI**
 
 Johannesburg · [LinkedIn](https://www.linkedin.com/in/qasimcarim) · open to AI engineer and AI architect roles
 
@@ -30,5 +30,13 @@ document screening service live at small scale (25 results written back as of De
   provider fallback, ACL-before-rank retrieval, deterministic decision gate). A generated
   mutation run kills **609 of 642** mutants, each of the 33 survivors is explained, and CI
   applies 22 hand-written breaks on every push.
+- **[kg-grounding-lab](https://github.com/mqcarim/kg-grounding-lab)**: when does a knowledge graph
+  beat vector retrieval for grounding an LLM in an institution's own records? Built so far: a graph of
+  **1,404** development-finance projects from five banks' open data, with **0** SHACL violations and every
+  fact in a named graph for the file it came from, and a
+  [live explorer](https://mqcarim.github.io/kg-grounding-lab/) that loads all **124,237** quads into the
+  browser and traces any answer row to that file's licence and SHA-256. Entity resolution proposes
+  **107** merges and applies none until a hand-labelled sample of **225** pairs measures it. The
+  comparison itself is pre-registered and not yet run.
 
-Python · C#/.NET · PostgreSQL/pgvector · LangGraph · LLM evaluation · ECM and workflow integration
+Python · C#/.NET · PostgreSQL/pgvector · LangGraph · RDF, SPARQL, OWL/SHACL · LLM evaluation · ECM and workflow integration
