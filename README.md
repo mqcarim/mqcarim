@@ -34,9 +34,10 @@ document screening service live at small scale (25 results written back as of De
   beat vector retrieval for grounding an LLM in an institution's own records? Built so far: a graph of
   **1,404** development-finance projects from five banks' open data, with **0** SHACL violations and every
   fact in a named graph for the file it came from, and a
-  [live explorer](https://mqcarim.github.io/kg-grounding-lab/) that loads all **124,237** quads into the
-  browser and traces any answer row to that file's licence and SHA-256. Entity resolution proposes
-  **107** merges and applies none until a hand-labelled sample of **225** pairs measures it. The
-  comparison itself is pre-registered and not yet run.
+  [live explorer](https://mqcarim.github.io/kg-grounding-lab/) that loads all **206,740** quads into the
+  browser and traces any answer row to that file's licence and SHA-256. Entity resolution was frozen with
+  written targets, then measured on a fresh holdout labelled by two blind AI models: precision **1.000**,
+  recall **0.729** across the whole candidate frame (95% interval 0.604 to 0.885), and is now applied in its
+  own named graph. The comparison itself is pre-registered and not yet run.
 
 Python · C#/.NET · PostgreSQL/pgvector · LangGraph · RDF, SPARQL, OWL/SHACL · LLM evaluation · ECM and workflow integration
